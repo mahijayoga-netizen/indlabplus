@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+*.sql
+!catalog_setup.sql
+!database_schema.sql
+*.sql.gz
+*.dump
+*.bak

@@ -1,0 +1,383 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.page-container {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #f4f5f8 0%,
+        #a6b9d9 45%,
+        #28599b 100%
+    );
+}
+
+/* BACKGROUND */
+
+.orange-circle {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background: #ffa323;
+    border-radius: 50%;
+    top: -105px;
+    left: 43%;
+}
+
+.yellow-circle {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: #fff080;
+    border-radius: 50%;
+    bottom: -220px;
+    left: -80px;
+}
+
+/* HEADER */
+
+.header {
+    position: relative;
+    z-index: 2;
+    width: 51.5%;
+    height: 140px;
+    padding: 15px 55px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #fff080;
+    border-radius: 0 0 100px 0;
+}
+
+.header-logos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-logos img {
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+}
+
+.header-text p {
+    font-size: 25px;
+    color: #080808;
+    white-space: nowrap;
+}
+
+.header-text strong {
+    display: block;
+    font-size: 24px;
+    color: #080808;
+    white-space: nowrap;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 4.2%;
+    min-height: 850px;
+}
+
+/* BAGIAN KIRI */
+
+.left-section {
+    width: 58%;
+    position: relative;
+}
+
+.brand h1 {
+    color: #fff080;
+    font-size: 100px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.brand h1 span {
+    color: #ffa323;
+}
+
+.brand p {
+    color: #050505;
+    font-size: 67px;
+    line-height: 1.16;
+    font-weight: 400;
+}
+
+/* MATA */
+
+.face {
+    position: relative;
+    width: 600px;
+    height: 350px;
+    margin-top: 10px;
+    margin-left: 190px;
+}
+
+.eye {
+    position: absolute;
+    background: #fff4e4;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eye-left {
+    width: 215px;
+    height: 235px;
+    left: 0;
+    top: 45px;
+}
+
+.eye-right {
+    width: 285px;
+    height: 320px;
+    left: 240px;
+    top: -15px;
+}
+
+.pupil {
+    background: #100706;
+    width: 42px;
+    height: 62px;
+    border-radius: 50%;
+}
+
+.eye-right .pupil {
+    width: 52px;
+    height: 85px;
+}
+
+/* MULUT */
+
+.mouth {
+    position: absolute;
+    width: 55px;
+    height: 25px;
+    border-bottom: 13px solid #ffbd13;
+    border-radius: 50%;
+    left: 170px;
+    bottom: -35px;
+    transform: rotate(15deg);
+}
+
+/* BAGIAN KANAN */
+
+.right-section {
+    position: relative;
+    width: 37%;
+    margin-top: 40px;
+}
+
+/* KARTU */
+
+.login-card {
+    position: relative;
+    width: 100%;
+    min-height: 730px;
+    margin-top: 90px;
+    padding: 100px 42px 35px;
+    border: 1.5px solid #222;
+    border-radius: 30px;
+    background: rgba(255, 244, 151, 0.82);
+}
+
+/* MASKOT ATAS */
+
+.top-mascot {
+    position: absolute;
+    width: 85%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    top: -165px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+/* ISI KARTU */
+
+.card-content {
+    position: relative;
+    z-index: 4;
+    text-align: center;
+}
+
+.card-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #000;
+}
+
+.description {
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.25;
+    color: #111;
+    max-width: 360px;
+    margin: 0 auto 38px;
+}
+
+/* TOMBOL ROLE */
+
+.role-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.role-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 63px;
+    padding: 12px 15px;
+    background: #092c79;
+    color: #fff;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.role-button:hover {
+    background: #17459e;
+}
+
+/* MASKOT BAWAH */
+
+.bottom-mascot {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.bottom-mascot img {
+    width: 155px;
+    height: 155px;
+    object-fit: contain;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .header {
+        width: 75%;
+        padding: 12px 25px;
+    }
+
+    .header-logos img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .header-text p,
+    .header-text strong {
+        font-size: 17px;
+    }
+
+    .main-content {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .right-section {
+        max-width: 500px;
+        margin: 30px auto 50px;
+    }
+
+    .face {
+        margin-left: 10%;
+        transform: scale(0.7);
+        transform-origin: top left;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .header {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .header-logos {
+        gap: 5px;
+    }
+
+    .header-logos img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .header-text p,
+    .header-text strong {
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .brand h1 {
+        font-size: 60px;
+    }
+
+    .brand p {
+        font-size: 40px;
+    }
+
+    .face {
+        margin-left: 0;
+        transform: scale(0.5);
+        height: 180px;
+    }
+
+    .login-card {
+        padding: 90px 22px 30px;
+        min-height: 650px;
+    }
+
+    .top-mascot {
+        top: -130px;
+    }
+
+    .card-content h2 {
+        font-size: 26px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .role-button {
+        font-size: 14px;
+        min-height: 55px;
+    }
+}
