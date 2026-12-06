@@ -26,16 +26,17 @@ Halaman jadwal menampilkan booking aktif lintas mahasiswa dalam minggu kerja (Se
 
 ## Koneksi database
 
-Default XAMPP: host `localhost`, database `db_peminjaman_lab`, user `root`, password kosong. Bila konfigurasi MySQL berbeda, atur environment variable `INDLAB_DB_HOST`, `INDLAB_DB_NAME`, `INDLAB_DB_USER`, dan `INDLAB_DB_PASSWORD` untuk Apache/PHP.
+Default XAMPP: host `localhost`, database `db_peminjaman_lab`, user `root`, password kosong. Untuk hosting, salin [database.local.php.example](./database.local.php.example) menjadi `database.local.php`, lalu isi host, nama database, user, dan password sesuai panel hosting. File `database.local.php` diabaikan Git dan tidak boleh diunggah ke repository. Environment variable `INDLAB_DB_HOST`, `INDLAB_DB_NAME`, `INDLAB_DB_USER`, dan `INDLAB_DB_PASSWORD` juga tetap didukung.
 
 ## Publikasi melalui GitHub dan hosting
 
 GitHub menyimpan kode sumber, tetapi tidak menjalankan PHP atau menyediakan database MySQL/MariaDB untuk aplikasi ini. Gunakan hosting yang mendukung PHP dan MySQL/MariaDB untuk URL publik.
 
-- Jangan commit file `.env`, dump database, backup, atau kredensial hosting. `.gitignore` mengecualikan file konfigurasi dan dump SQL; `catalog_setup.sql` adalah migrasi aplikasi yang aman disertakan.
-- Buat database dan user database pada hosting, lalu impor dump database melalui phpMyAdmin milik hosting. Jangan menyimpan dump database di repository GitHub.
+- Jangan commit file `.env`, `database.local.php`, dump database, backup, atau kredensial hosting. `.gitignore` mengecualikan file konfigurasi dan dump SQL; berkas skema/migrasi aplikasi aman disertakan.
+- Buat database dan user database pada hosting, catat hostname yang diberikan panel, lalu gunakan phpMyAdmin hosting.
 - Untuk menyiapkan database kosong, pilih database yang baru dibuat lalu impor [database_schema.sql](./database_schema.sql), setelah itu impor [catalog_setup.sql](./catalog_setup.sql). `database_schema.sql` berisi definisi tabel saja, bukan data akun atau booking.
 - Jika perlu memindahkan data lokal, ekspor database secara terpisah dari phpMyAdmin XAMPP dan impor ke database hosting yang sudah dibuat. Jangan commit atau unggah dump berisi data ke repository publik.
-- Atur `INDLAB_DB_HOST`, `INDLAB_DB_NAME`, `INDLAB_DB_USER`, dan `INDLAB_DB_PASSWORD` di konfigurasi/environment hosting. Nilai default XAMPP di atas bukan untuk hosting produksi.
+- Salin `database.local.php.example` menjadi `database.local.php` pada folder aplikasi di hosting, lalu isi nilai dari panel database. Jangan gunakan `localhost` kecuali panel hosting memang menyebutkannya.
+- Nilai default XAMPP di atas bukan untuk hosting produksi.
 - Hosting gratis cocok untuk demo, tetapi periksa kebijakan penyimpanan, backup, HTTPS, dan data penggunanya sebelum memindahkan data akun atau booking yang sebenarnya.
 - `setup_se.php` hanya mengizinkan pembuatan akun SE pertama dari komputer server. Siapkan akun SE sebelum memindahkan database, atau gunakan prosedur admin bootstrap yang aman di hosting.

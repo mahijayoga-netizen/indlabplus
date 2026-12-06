@@ -1,6 +1,7 @@
 .env
 .env.*
 !.env.example
+database.local.php
 
 *.sql
 !catalog_setup.sql
